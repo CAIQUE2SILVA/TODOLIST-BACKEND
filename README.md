@@ -160,9 +160,6 @@ interface Task {
 - Os dados são armazenados em memória (não persistem após reiniciar o servidor)
 - O servidor roda na porta 3000 por padrão
 
-## 👤 Autor
-
-Seu Nome
 
 ## 📄 Licença
 
